@@ -1,0 +1,38 @@
+{
+    "GUILD_ID": "1299452443200847914",
+
+    "CHANNEL_IDS": {
+        "internship": "1512775019229347960",
+        "job": "1512774933565145168",
+        "hackathon": "1512775078377558107",
+        "general": "1513076535752658965"
+    },
+
+    "SCRAPE_INTERVAL_MINUTES": 30,
+    "MAX_OPPORTUNITIES_PER_RUN": 50,
+    "DATA_FILE": "data/opportunities.json",
+
+    "TELEGRAM_CHANNELS": [
+        "https://t.me/s/merademy",
+        "https://t.me/s/freshershunt",
+        "https://t.me/s/ytsmart1437",
+        "https://t.me/s/goyalarsh",
+        "https://t.me/s/gocareers",
+        "https://t.me/s/edubard_internship",
+        "https://t.me/s/jobwithmayra",
+        "https://t.me/s/Fresherjobsadda",
+        "https://t.me/s/jobs_and_internships_updates",
+        "https://t.me/s/offcampus_phodenge",
+        "https://t.me/s/PLACEMENTLELO",
+        "https://t.me/s/vishalkumar_linkedin"
+    ],
+
+    "UNSTOP_URLS": [
+        "https://unstop.com/internships",
+        "https://unstop.com/competitions",
+        "https://unstop.com/hackathons"
+    ],
+
+    "DEVPOST_URL": "https://devpost.com/hackathons",
+    "MLH_URL": "https://mlh.io/seasons/2025/events"
+}

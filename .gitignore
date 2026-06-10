@@ -1,0 +1,20 @@
+# Environment
+.env
+
+# Data
+data/
+bot.log
+*.json
+!config.json
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
